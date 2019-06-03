@@ -10,7 +10,7 @@ int numPages;
 int numPerPage;
 ```
 
-GalleryElement description:
+GalleryElement is the representation of a doujinshi, it contains the following elements:
 ```Cs
 // ID of the doujinshi
 long id;
@@ -42,12 +42,49 @@ int numPages;
 // Seams to always be an empty string ?
 string scanlator;
 
-// Date when the dounjinshi was uploaded
+// Date when the doujinshi was uploaded
 DateTime uploadDate;
 
 // Tags contained in the doujinshi
 Tag[] tags;
 
-// Number of people who put this dounjinshi in their favorite
+// Number of people who put this doujinshi in their favorite
 int numFavorites;
+```
+
+Page is the representation of a doujinshi page, it contains the following elements:
+```Cs
+// Width of the page
+int width;
+
+// Height of the page
+int height;
+
+// Format of the page, either PageFormat.JPG or PageFormat.PNG
+PageFormat format;
+
+// Image of the page
+Uri imageUrl;
+
+// Preview of the page, null for cover and thumbnail
+Uri previewUrl
+```
+
+Tag is the representation of a tag, it contains the following elements:
+```Cs
+// ID of the tag
+int id;
+
+// Type of the tag, must be one of the following: Tag, Character,
+// Language, Parody, Category, Artist or Group
+TagType type;
+
+// Name of the tag
+string name;
+
+// Url of the tag in the format /tag/[name], the full URL is https://nhentai.net/tag/[name]/
+string url;
+
+// Number of doujinshi with this tag
+int count;
 ```
