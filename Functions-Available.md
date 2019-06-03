@@ -1,4 +1,4 @@
-You can use the following functions to interact with the library, for more information about what they return, see the [Search Result page](Search-Result).
+You can use the following functions to interact with the library, for more information about what they return, see the [Search Result](Search-Result) page.
 ```Cs
 // Search for doujinshis given some tags
 public static async Task<Search.SearchResult> SearchByTagsAsync(params string[] tags);
