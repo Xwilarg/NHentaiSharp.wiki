@@ -50,6 +50,9 @@ Tag[] tags;
 
 // Number of people who put this doujinshi in their favorite
 int numFavorites;
+
+// URL of the doujinshi
+Uri url;
 ```
 
 Page is the representation of a doujinshi page, it contains the following elements:
