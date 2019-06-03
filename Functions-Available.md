@@ -21,7 +21,8 @@ By default a tag is just a string containing it value, but you can use the follo
 // Get the exact match
 public static string GetExactTag(string tag);
 
-// Get a category tag, Search.TagType must be one of the following: Tag, Character, Language, Parody, Category, Artist or Group
+// Get a category tag, Search.TagType must be one of the following: Tag, Character,
+// Language, Parody, Category, Artist or Group
 public static string GetCategoryTag(string tag, Search.TagType type);
 
 // Get a tag to exclude from the search
