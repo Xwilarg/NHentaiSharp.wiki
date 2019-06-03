@@ -12,8 +12,8 @@ public static async Task<Search.SearchResult> SearchByTagIdAsync(int id, int pag
 // Search for a doujinshi given it ID
 public static async Task<Search.GalleryElement> SearchByIdAsync(int id);
 
-// Search for doujinshis
-public static async Task<Search.SearchResult> SearchAsync();
+// Search for doujinshis, optionally can provide the page
+public static async Task<Search.SearchResult> SearchAsync(int page = 1);
 ```
 
 By default a tag is just a string containing it value, but you can use the following functions to improve your search:
